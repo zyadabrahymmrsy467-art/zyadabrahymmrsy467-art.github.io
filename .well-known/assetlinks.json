@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.ghorbamasri.app",
+    "sha256_cert_fingerprints": ["2C:31:8D:E4:AC:93:49:33:6A:95:AE:56:F0:32:F1:93:A9:40:8A:B1:D0:81:D7:14:CA:6D:9B:8C:DF:3D:51:FD"]
+  }
+}]
